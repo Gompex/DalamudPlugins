@@ -33,7 +33,7 @@
     "Author": "Dawid",
     "Name": "Inventory Triage",
     "InternalName": "InventoryTriage",
-    "AssemblyVersion": "1.0.2.0",
+    "AssemblyVersion": "1.0.3.0",
     "Description": "Replaces the inventory with a native Flow window (Inbox, Shelves, Outbox), a Value map and context pouches. Every item gets a verdict: Market Board, vendor, GC seals, desynth or keep.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -51,12 +51,12 @@
     "LoadPriority": 0,
     "Punchline": "A new inventory that tells you what to do with every item.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.2/InventoryTriage-1.0.2.0.zip",
-    "DownloadLinkUpdate": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.2/InventoryTriage-1.0.2.0.zip",
-    "DownloadLinkTesting": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.2/InventoryTriage-1.0.2.0.zip",
+    "DownloadLinkInstall": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.3/InventoryTriage-1.0.3.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.3/InventoryTriage-1.0.3.0.zip",
+    "DownloadLinkTesting": "https://github.com/Gompex/DalamudPlugins/releases/download/InventoryTriage-v1.0.3/InventoryTriage-1.0.3.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796217714,
+    "LastUpdate": 1796218864,
     "DownloadCount": 0
   }
 ]
