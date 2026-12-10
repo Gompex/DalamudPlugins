@@ -86,5 +86,35 @@
         "IsTestingExclusive":  false,
         "LastUpdate":  1795115546,
         "DownloadCount":  0
+    },
+    {
+        "Author":  "Dawid",
+        "Name":  "Kasegi",
+        "InternalName":  "Kasegi",
+        "AssemblyVersion":  "0.1.0.0",
+        "Description":  "Ranks every recipe you can craft by profit, using live Universalis prices for your world, data centre or region, your crafter levels, master books and specialist jobs. Counts materials you already own (bags and retainers) as free, crafts intermediates when that is cheaper, uses HQ prices where you can HQ, and weighs sales per day, competing listings and the 5% market tax. Shows where every material comes from (who gathers or crafts it, vendors) and builds a shopping list. Information only: it never crafts, buys or lists anything for you.",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "crafting",
+                     "market",
+                     "gil",
+                     "universalis",
+                     "profit",
+                     "ui"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "Kasegi (稼ぎ, earnings): which crafts make you the most gil right now.",
+        "AcceptsFeedback":  false,
+        "DownloadLinkInstall":  "https://github.com/Gompex/DalamudPlugins/releases/download/Kasegi-v0.1.0/Kasegi-0.1.0.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/Gompex/DalamudPlugins/releases/download/Kasegi-v0.1.0/Kasegi-0.1.0.0.zip",
+        "DownloadLinkTesting":  "https://github.com/Gompex/DalamudPlugins/releases/download/Kasegi-v0.1.0/Kasegi-0.1.0.0.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796939534,
+        "DownloadCount":  0
     }
 ]
